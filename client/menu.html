@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" referrerpolicy="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="nav.css" />
+    <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+    <!--Header section-->
+    <div class="header">
+        <div class="container">
+            <div class="nav_bar_1">
+                <div class="logo">
+                    <h3>BiteDash</h3>
+                </div>
+                <div class="nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">About</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="nav_bar_2">
+                <div class="cart_icon">
+                    <a href="cart.html"><i class="fa-solid fa-cart-arrow-down"></i></a>
+                </div>
+                <div class="sign_btn" id="auth_nav">
+                    <a href="login.html" class="nav_login">Sign In</a>
+                     <!-- <div class="profile">
+                        <div class="icon">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                     </div> -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Menu section-->
+    <div class="menu">
+        <div class="container">
+            <div class="menu_header">
+                <h3>Explore the Menu</h3>
+                <p>High-Definition Hospitality delivered to your door.</p>
+                <div class="filter_btn">
+                    <button onclick="allMenu()">All</button>
+                    <button onclick="filterMenu('Starter')">Starter</button>
+                    <button onclick="filterMenu('Course')">Main Course</button>
+                    <button onclick="filterMenu('Dessert')">Dessert</button>
+                </div>
+            </div>
+            <div class="menu_box" id="menu">
+                <div class="box"></div>
+            </div>
+        </div>
+    </div>
+    <!--Footer Section-->
+    <div class="footer">
+        <div class="contant">
+            <p>© 2026 BiteDash. High-Definition Hospitality.</p>
+        </div>
+    </div>
+    <script src="product.js"></script>
+    <script src="index.js"></script>
+    <script src="nav.js"></script>
+</body>
+</html>

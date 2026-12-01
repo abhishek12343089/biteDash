@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="nav.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #fff8f5;
+            color: #333;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .upper {
+            width: 100%;
+            height: 380px;
+            background: url("./image/contact_bg.jpeg") center center/cover no-repeat;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .upper::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, .45);
+        }
+
+        .upper h2 {
+            position: relative;
+            z-index: 1;
+            font-size: 58px;
+            color: #fff;
+            margin-bottom: 18px;
+        }
+
+        .upper p {
+            position: relative;
+            z-index: 1;
+            color: white;
+            font-size: 18px;
+            width: 65%;
+            line-height: 30px;
+        }
+
+        .contact_container {
+            width: 90%;
+            margin: 60px auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 35px;
+        }
+
+        .message {
+            width: 67%;
+            background: white;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, .12);
+        }
+
+        .message h3 {
+            font-size: 42px;
+            color: #b54d21;
+            margin-bottom: 15px;
+        }
+
+        .message p {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 30px;
+            line-height: 28px;
+        }
+
+        .row {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .row div {
+            width: 50%;
+        }
+
+        label {
+            display: block;
+            font-size: 15px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #444;
+        }
+
+        input,
+        select,
+        textarea {
+
+            width: 100%;
+            padding: 15px;
+
+            background: #fff8f5;
+
+            border: 1px solid #e4d2ca;
+
+            border-radius: 12px;
+
+            font-size: 16px;
+
+            outline: none;
+
+            margin-bottom: 25px;
+
+            transition: .3s;
+
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+
+            border-color: #b54d21;
+
+        }
+
+        textarea {
+
+            height: 150px;
+
+            resize: none;
+
+        }
+
+        button {
+
+            background: #b54d21;
+
+            color: white;
+
+            padding: 16px 40px;
+
+            border: none;
+
+            border-radius: 40px;
+
+            font-size: 17px;
+
+            cursor: pointer;
+
+            transition: .3s;
+
+        }
+
+        button:hover {
+
+            background: #913613;
+
+        }
+
+        .contact_club {
+
+            width: 33%;
+
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 25px;
+
+        }
+
+        .contact {
+
+            background: #3b241c;
+
+            padding: 35px;
+
+            border-radius: 25px;
+
+            color: white;
+
+            box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+
+        }
+
+        .contact h3 {
+
+            font-size: 34px;
+
+            color: #ff8247;
+
+            margin-bottom: 35px;
+
+        }
+
+        .head {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 15px;
+
+            font-size: 15px;
+
+            font-weight: bold;
+
+            color: #ff8247;
+
+            margin-top: 20px;
+
+        }
+
+        .head i {
+
+            width: 45px;
+
+            height: 45px;
+
+            background: #c65b2b;
+
+            border-radius: 10px;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            font-size: 18px;
+
+            color: white;
+
+        }
+
+        .des {
+
+            margin-left: 60px;
+
+            margin-top: 10px;
+
+            color: #eee;
+
+            line-height: 24px;
+
+        }
+
+        .contact hr {
+
+            margin: 35px 0;
+
+            border: .5px solid rgba(255, 255, 255, .2);
+
+        }
+
+        .social {
+
+            display: flex;
+
+            gap: 15px;
+
+            margin-top: 20px;
+
+        }
+
+        .social a {
+
+            width: 45px;
+
+            height: 45px;
+
+            background: #5d463d;
+
+            color: white;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            border-radius: 50%;
+
+            transition: .3s;
+
+        }
+
+        .social a:hover {
+
+            background: #ff8247;
+
+        }
+
+        .club {
+
+            background: #ff6b35;
+
+            padding: 30px;
+
+            border-radius: 25px;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            color: white;
+
+        }
+
+        .club h3 {
+
+            font-size: 32px;
+
+            margin-bottom: 10px;
+
+        }
+
+        .club p {
+
+            line-height: 28px;
+
+        }
+
+        .club .icon {
+
+            width: 65px;
+
+            height: 65px;
+
+            background: rgba(255, 255, 255, .25);
+
+            border-radius: 50%;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            font-size: 28px;
+
+        }
+
+        .map {
+
+            width: 90%;
+
+            margin: 0 auto 70px;
+
+        }
+
+        .map iframe {
+
+            width: 100%;
+
+            height: 380px;
+
+            border: none;
+
+            border-radius: 25px;
+
+            box-shadow: 0 8px 20px rgba(0, 0, 0, .12);
+
+        }
+
+        @media(max-width:900px) {
+
+            .upper h2 {
+                font-size: 42px;
+            }
+
+            .upper p {
+                width: 90%;
+            }
+
+            .contact_container {
+
+                flex-direction: column;
+
+            }
+
+            .message,
+            .contact_club {
+
+                width: 100%;
+
+            }
+
+            .row {
+
+                flex-direction: column;
+
+            }
+
+            .row div {
+
+                width: 100%;
+
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="nav_bar_1">
+                <div class="logo">
+                    <h3>BiteDash</h3>
+                </div>
+                <div class="nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">About</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="nav_bar_2">
+                <div class="cart_icon">
+                    <a href="cart.html"><i class="fa-solid fa-cart-arrow-down"></i></a>
+                </div>
+                <div class="sign_btn" id="auth_nav">
+                    <a href="login.html" class="nav_login">Sign In</a>
+                     <!-- <div class="profile">
+                        <div class="icon">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                     </div> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="upper">
+
+        <h2>Get in Touch</h2>
+
+        <p>
+            We're here to ensure your BiteDash experience is as seamless as your next meal.
+            Let us know how we can help.
+        </p>
+
+    </div>
+
+    <div class="contact_container">
+
+        <div class="message">
+
+            <form>
+
+                <h3>Send us a message</h3>
+
+                <p>
+                    Whether it's a question about an order or just a hello,
+                    we'd love to hear from you.
+                </p>
+                <div class="row">
+                    <div>
+                        <label for="fname">Full Name</label>
+                        <input type="text" id="fname" placeholder="Enter your full name">
+                    </div>
+
+                    <div>
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div>
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="Enter phone number">
+                    </div>
+
+                    <div>
+                        <label for="subject">Subject</label>
+                        <select id="subject">
+                            <option value="" selected disabled>Select Subject</option>
+                            <option>Order Support</option>
+                            <option>General Inquiry</option>
+                            <option>Feedback</option>
+                            <option>Partnership</option>
+                        </select>
+                    </div>
+                </div>
+
+                <label for="message">Message</label>
+
+                <textarea id="message" placeholder="Write your message here..."></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="contact_club">
+
+            <div class="contact">
+
+                <h3>Contact Information</h3>
+
+                <div class="head">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>EMAIL US</span>
+                </div>
+
+                <p class="des">
+                    support@bitedash.com
+                </p>
+
+                <div class="head">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>CALL US</span>
+                </div>
+
+                <p class="des">
+                    +91 86514 37683
+                </p>
+
+                <div class="head">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>OFFICE</span>
+                </div>
+
+                <p class="des">
+                    Adityapur,
+                    Jamshedpur,
+                    Jharkhand - 831014
+                </p>
+
+                <hr>
+
+                <p style="font-size:20px;margin-bottom:18px;">
+                    Follow our journey
+                </p>
+
+                <div class="social">
+
+                    <a href="#">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="club">
+                <div>
+                    <h3>Join the Club</h3>
+                    <p>
+                        Get weekly treats,
+                        offers and delicious updates
+                        straight to your inbox.
+                    </p>
+                </div>
+
+                <div class="icon">
+                    <i class="fa-solid fa-gift"></i>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div class="map">
+
+        <iframe src="https://www.google.com/maps?q=Adityapur,Jamshedpur,Jharkhand&output=embed" loading="lazy"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+
+    <script>
+
+        const form = document.querySelector("form");
+
+        form.addEventListener("submit", async function (e) {
+
+            e.preventDefault();
+
+            const name = document.getElementById("fname").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const phone = document.getElementById("phone").value.trim();
+            const subject = document.getElementById("subject").value;
+            const message = document.getElementById("message").value.trim();
+
+            if (name === "" || email === "" || phone === "" || subject === "" || message === "") {
+                alert("Please fill all fields.");
+                return;
+            }
+
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!emailPattern.test(email)) {
+
+                alert("Please enter a valid email address.");
+
+                return;
+
+            }
+
+            const phonePattern = /^[0-9]{10}$/;
+
+            if (!phonePattern.test(phone)) {
+
+                alert("Enter a valid 10 digit phone number.");
+
+                return;
+
+            }
+
+            alert(
+                "Thank You, " + name + "!\n\n" +
+                "Your message has been sent successfully.\n\n" +
+                "Subject : " + subject
+            );
+            const send_contact = await fetch('http://localhost:3000/contact',
+                {
+                    method:'POST',
+                    headers:{'Content-type':'application/json'},
+                    body: JSON.stringify({Name:name, Email: email, phone:phone, subject:subject, message:message})
+                }
+            )
+            const get_contact = await send_contact.json()
+            alert(get_contact.msg)
+
+            form.reset();
+            document.getElementById("subject").selectedIndex = 0;
+
+        });
+
+    </script>
+    <script src="nav.js"></script>
+</body>
+
+</html>
